@@ -1,0 +1,313 @@
+# Translations template for HIB Before & After.
+# Copyright (C) 2026 Hans Ivar Bendiksen
+# This file is distributed under the same license as the HIB Before & After
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: HIB Before & After 1.0.1\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-15 00:00+0000\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Hans Ivar Bendiksen\n"
+"Language-Team: Bokmål\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.10.3\n"
+
+#: panel.php:59
+msgid "Access denied."
+msgstr ""
+
+#: hib-before-after.php:203
+msgid "Adjust the block in the settings sidebar."
+msgstr ""
+
+#: product.php:61 product.php:166
+msgid "After"
+msgstr ""
+
+#: product.php:24
+msgid "After image"
+msgstr ""
+
+#: product.php:61
+msgid "After label"
+msgstr ""
+
+#: product.php:47
+msgid "Arrow Handle"
+msgstr ""
+
+#: product.php:52
+msgid "Arrows"
+msgstr ""
+
+#: product.php:39
+msgid "Aspect ratio"
+msgstr ""
+
+#: product.php:60 product.php:165
+msgid "Before"
+msgstr ""
+
+#: product.php:23
+msgid "Before image"
+msgstr ""
+
+#: product.php:60
+msgid "Before label"
+msgstr ""
+
+#: product.php:30
+msgid "Carpentry · new facade"
+msgstr ""
+
+#: hib-before-after.php:202 panel.php:153
+msgid "Choose image"
+msgstr ""
+
+#: product.php:24
+msgid ""
+"Choose two images of the same view. Add image descriptions in the Media "
+"Library."
+msgstr ""
+
+#: product.php:46
+msgid "Classic"
+msgstr ""
+
+#: product.php:189
+msgid "Compare images"
+msgstr ""
+
+#: product.php:55
+msgid "Corner radius (px)"
+msgstr ""
+
+#: panel.php:198
+msgid "Dark mode"
+msgstr ""
+
+#: product.php:44
+msgid "Design"
+msgstr ""
+
+#: product.php:31
+msgid "Detailing · a polished finish"
+msgstr ""
+
+#: product.php:62
+msgid "Direction"
+msgstr ""
+
+#: product.php:50
+msgid "Divider color"
+msgstr ""
+
+#: product.php:51
+msgid "Divider width (px)"
+msgstr ""
+
+#: product.php:34
+msgid "Editing · color grading"
+msgstr ""
+
+#: panel.php:211
+msgid "Erase settings when this plugin is deleted"
+msgstr ""
+
+#: product.php:42
+msgid "Fill and crop"
+msgstr ""
+
+#: product.php:42
+msgid "Fit entire image"
+msgstr ""
+
+#: product.php:64
+msgid "Follow mouse on hover"
+msgstr ""
+
+#: product.php:19
+msgid "Frame and handle"
+msgstr ""
+
+#: product.php:57
+msgid "Frame color"
+msgstr ""
+
+#: product.php:58
+msgid "Frame shadow"
+msgstr ""
+
+#: product.php:56
+msgid "Frame width (px)"
+msgstr ""
+
+#: product.php:33
+msgid "Garden · planting a border"
+msgstr ""
+
+#: product.php:52
+msgid "Grip"
+msgstr ""
+
+#: product.php:52
+msgid "Handle"
+msgstr ""
+
+#: product.php:53
+msgid "Handle color"
+msgstr ""
+
+#: product.php:54
+msgid "Handle size (px)"
+msgstr ""
+
+#: product.php:28
+msgid "Hide comparison"
+msgstr ""
+
+#: product.php:62
+msgid "Horizontal"
+msgstr ""
+
+#: product.php:26
+msgid "Illustrated example when both images are empty"
+msgstr ""
+
+#: product.php:42
+msgid "Image fitting"
+msgstr ""
+
+#: product.php:18
+msgid "Images"
+msgstr ""
+
+#: product.php:21
+msgid "Interaction"
+msgstr ""
+
+#: product.php:32
+msgid "Interior · a new living room"
+msgstr ""
+
+#: product.php:20
+msgid "Labels"
+msgstr ""
+
+#: panel.php:218
+msgid "Live preview"
+msgstr ""
+
+#: product.php:40
+msgid "Match before image"
+msgstr ""
+
+#: product.php:46
+msgid "Minimal"
+msgstr ""
+
+#: panel.php:190
+msgid "Original settings restored."
+msgstr ""
+
+#: product.php:198
+msgid "Pause comparison"
+msgstr ""
+
+#: product.php:46
+msgid "Photographer"
+msgstr ""
+
+#: product.php:29
+msgid "Photography · light and shade"
+msgstr ""
+
+#: product.php:198
+msgid "Play comparison"
+msgstr ""
+
+#: panel.php:208
+msgid "Plugin preferences"
+msgstr ""
+
+#: panel.php:39
+msgid "Preview unavailable. Check your values and try again."
+msgstr ""
+
+#: hib-before-after.php:202
+msgid "Remove"
+msgstr ""
+
+#: product.php:66
+msgid "Repeat demonstration with pause control"
+msgstr ""
+
+#: panel.php:225
+msgid "Restore defaults"
+msgstr ""
+
+#: panel.php:40
+msgid "Restore the original settings?"
+msgstr ""
+
+#: product.php:47
+msgid "Retro"
+msgstr ""
+
+#: product.php:52
+msgid "Round"
+msgstr ""
+
+#: panel.php:224
+msgid "Save changes"
+msgstr ""
+
+#: product.php:175
+msgid "Select both images to compare them."
+msgstr ""
+
+#: panel.php:179
+msgid "Settings"
+msgstr ""
+
+#: panel.php:190
+msgid "Settings saved."
+msgstr ""
+
+#: product.php:65
+msgid "Show a brief introduction"
+msgstr ""
+
+#: product.php:59
+msgid "Show labels"
+msgstr ""
+
+#: product.php:52
+msgid "Square"
+msgstr ""
+
+#: product.php:63
+msgid "Start position (%)"
+msgstr ""
+
+#: panel.php:196
+msgid "User guide"
+msgstr ""
+
+#: product.php:62
+msgid "Vertical"
+msgstr ""
+
+#: product.php:47
+msgid "Vertical Reveal"
+msgstr ""
+
+#: product.php:35
+msgid "Web design · a new layout"
+msgstr ""
+

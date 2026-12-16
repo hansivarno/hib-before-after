@@ -1,0 +1,317 @@
+# Norwegian Bokmål (Norway) translations for HIB Before & After.
+# Copyright (C) 2026 Hans Ivar Bendiksen
+# This file is distributed under the same license as the HIB Before & After
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: HIB Before & After 1.0.1\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-15 00:00+0000\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Hans Ivar Bendiksen\n"
+"Language: nb_NO\n"
+"Language-Team: Bokmål\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.10.3\n"
+
+#: panel.php:59
+msgid "Access denied."
+msgstr "Ingen tilgang."
+
+#: hib-before-after.php:203
+msgid "Adjust the block in the settings sidebar."
+msgstr "Tilpass blokken i sidepanelet for innstillinger."
+
+#: product.php:61 product.php:166
+msgid "After"
+msgstr "Etter"
+
+#: product.php:24
+msgid "After image"
+msgstr "Etterbilde"
+
+#: product.php:61
+msgid "After label"
+msgstr "Etikett for etterbildet"
+
+#: product.php:47
+msgid "Arrow Handle"
+msgstr "Pilhåndtak"
+
+#: product.php:52
+msgid "Arrows"
+msgstr "Piler"
+
+#: product.php:39
+msgid "Aspect ratio"
+msgstr "Sideforhold"
+
+#: product.php:60 product.php:165
+msgid "Before"
+msgstr "Før"
+
+#: product.php:23
+msgid "Before image"
+msgstr "Førbilde"
+
+#: product.php:60
+msgid "Before label"
+msgstr "Etikett for førbildet"
+
+#: product.php:30
+msgid "Carpentry · new facade"
+msgstr "Håndverk · ny fasade"
+
+#: hib-before-after.php:202 panel.php:153
+msgid "Choose image"
+msgstr "Velg bilde"
+
+#: product.php:24
+msgid ""
+"Choose two images of the same view. Add image descriptions in the Media "
+"Library."
+msgstr ""
+"Velg to bilder med samme utsnitt. Legg inn bildebeskrivelser i "
+"mediebiblioteket."
+
+#: product.php:46
+msgid "Classic"
+msgstr "Klassisk"
+
+#: product.php:189
+msgid "Compare images"
+msgstr "Sammenlign bilder"
+
+#: product.php:55
+msgid "Corner radius (px)"
+msgstr "Hjørneradius (px)"
+
+#: panel.php:198
+msgid "Dark mode"
+msgstr "Mørk modus"
+
+#: product.php:44
+msgid "Design"
+msgstr "Design"
+
+#: product.php:31
+msgid "Detailing · a polished finish"
+msgstr "Bilpleie · nypolert lakk"
+
+#: product.php:62
+msgid "Direction"
+msgstr "Retning"
+
+#: product.php:50
+msgid "Divider color"
+msgstr "Skillelinjefarge"
+
+#: product.php:51
+msgid "Divider width (px)"
+msgstr "Linjetykkelse (px)"
+
+#: product.php:34
+msgid "Editing · color grading"
+msgstr "Bilderedigering · fargejustering"
+
+#: panel.php:211
+msgid "Erase settings when this plugin is deleted"
+msgstr "Fjern innstillingene når utvidelsen slettes"
+
+#: product.php:42
+msgid "Fill and crop"
+msgstr "Fyll og beskjær"
+
+#: product.php:42
+msgid "Fit entire image"
+msgstr "Vis hele bildet"
+
+#: product.php:64
+msgid "Follow mouse on hover"
+msgstr "Følg musepekeren"
+
+#: product.php:19
+msgid "Frame and handle"
+msgstr "Ramme og håndtak"
+
+#: product.php:57
+msgid "Frame color"
+msgstr "Rammefarge"
+
+#: product.php:58
+msgid "Frame shadow"
+msgstr "Skygge på ramme"
+
+#: product.php:56
+msgid "Frame width (px)"
+msgstr "Rammebredde (px)"
+
+#: product.php:33
+msgid "Garden · planting a border"
+msgstr "Hage · et nytt blomsterbed"
+
+#: product.php:52
+msgid "Grip"
+msgstr "Grep"
+
+#: product.php:52
+msgid "Handle"
+msgstr "Håndtak"
+
+#: product.php:53
+msgid "Handle color"
+msgstr "Håndtaksfarge"
+
+#: product.php:54
+msgid "Handle size (px)"
+msgstr "Størrelse på håndtak (px)"
+
+#: product.php:28
+msgid "Hide comparison"
+msgstr "Skjul sammenligningen"
+
+#: product.php:62
+msgid "Horizontal"
+msgstr "Horisontal"
+
+#: product.php:26
+msgid "Illustrated example when both images are empty"
+msgstr "Illustrert eksempel når begge bildene mangler"
+
+#: product.php:42
+msgid "Image fitting"
+msgstr "Bildetilpasning"
+
+#: product.php:18
+msgid "Images"
+msgstr "Bilder"
+
+#: product.php:21
+msgid "Interaction"
+msgstr "Samhandling"
+
+#: product.php:32
+msgid "Interior · a new living room"
+msgstr "Interiør · ny stue"
+
+#: product.php:20
+msgid "Labels"
+msgstr "Etiketter"
+
+#: panel.php:218
+msgid "Live preview"
+msgstr "Forhåndsvisning"
+
+#: product.php:40
+msgid "Match before image"
+msgstr "Følg førbildet"
+
+#: product.php:46
+msgid "Minimal"
+msgstr "Minimal"
+
+#: panel.php:190
+msgid "Original settings restored."
+msgstr "Standardinnstillingene er gjenopprettet."
+
+#: product.php:198
+msgid "Pause comparison"
+msgstr "Sett sammenligning på pause"
+
+#: product.php:46
+msgid "Photographer"
+msgstr "Fotograf"
+
+#: product.php:29
+msgid "Photography · light and shade"
+msgstr "Foto · lys og skygge"
+
+#: product.php:198
+msgid "Play comparison"
+msgstr "Spill av sammenligning"
+
+#: panel.php:208
+msgid "Plugin preferences"
+msgstr "Valg for utvidelsen"
+
+#: panel.php:39
+msgid "Preview unavailable. Check your values and try again."
+msgstr "Forhåndsvisning er utilgjengelig. Sjekk verdiene og prøv igjen."
+
+#: hib-before-after.php:202
+msgid "Remove"
+msgstr "Fjern"
+
+#: product.php:66
+msgid "Repeat demonstration with pause control"
+msgstr "Gjenta demonstrasjonen med pauseknapp"
+
+#: panel.php:225
+msgid "Restore defaults"
+msgstr "Gjenopprett standardvalg"
+
+#: panel.php:40
+msgid "Restore the original settings?"
+msgstr "Gjenopprette de opprinnelige innstillingene?"
+
+#: product.php:47
+msgid "Retro"
+msgstr "Retro"
+
+#: product.php:52
+msgid "Round"
+msgstr "Rundt"
+
+#: panel.php:224
+msgid "Save changes"
+msgstr "Lagre endringer"
+
+#: product.php:175
+msgid "Select both images to compare them."
+msgstr "Velg begge bildene for å sammenligne dem."
+
+#: panel.php:179
+msgid "Settings"
+msgstr "Innstillinger"
+
+#: panel.php:190
+msgid "Settings saved."
+msgstr "Innstillingene er lagret."
+
+#: product.php:65
+msgid "Show a brief introduction"
+msgstr "Vis en kort introduksjon"
+
+#: product.php:59
+msgid "Show labels"
+msgstr "Vis etiketter"
+
+#: product.php:52
+msgid "Square"
+msgstr "Firkantet"
+
+#: product.php:63
+msgid "Start position (%)"
+msgstr "Startposisjon (%)"
+
+#: panel.php:196
+msgid "User guide"
+msgstr "Brukerveiledning"
+
+#: product.php:62
+msgid "Vertical"
+msgstr "Vertikal"
+
+#: product.php:47
+msgid "Vertical Reveal"
+msgstr "Vertikal avdekking"
+
+#: product.php:35
+msgid "Web design · a new layout"
+msgstr "Webdesign · ny layout"
+
