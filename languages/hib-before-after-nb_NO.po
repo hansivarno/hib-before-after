@@ -6,7 +6,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: HIB Before & After 1.0.1\n"
+"Project-Id-Version: HIB Before & After 1.0.2\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-12-15 00:00+0000\n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.10.3\n"
 
-#: panel.php:59
+#: panel.php:61 sharing.php:76
 msgid "Access denied."
 msgstr "Ingen tilgang."
 
@@ -67,7 +67,7 @@ msgstr "Etikett for førbildet"
 msgid "Carpentry · new facade"
 msgstr "Håndverk · ny fasade"
 
-#: hib-before-after.php:202 panel.php:153
+#: hib-before-after.php:202 panel.php:155
 msgid "Choose image"
 msgstr "Velg bilde"
 
@@ -91,7 +91,7 @@ msgstr "Sammenlign bilder"
 msgid "Corner radius (px)"
 msgstr "Hjørneradius (px)"
 
-#: panel.php:198
+#: panel.php:200
 msgid "Dark mode"
 msgstr "Mørk modus"
 
@@ -119,7 +119,7 @@ msgstr "Linjetykkelse (px)"
 msgid "Editing · color grading"
 msgstr "Bilderedigering · fargejustering"
 
-#: panel.php:211
+#: panel.php:213
 msgid "Erase settings when this plugin is deleted"
 msgstr "Fjern innstillingene når utvidelsen slettes"
 
@@ -179,6 +179,12 @@ msgstr "Skjul sammenligningen"
 msgid "Horizontal"
 msgstr "Horisontal"
 
+#: sharing.php:173
+msgid "I am authorized and agree to share this domain for this plugin."
+msgstr ""
+"Jeg har fullmakt og samtykker til å dele dette domenet for denne "
+"utvidelsen."
+
 #: product.php:26
 msgid "Illustrated example when both images are empty"
 msgstr "Illustrert eksempel når begge bildene mangler"
@@ -203,7 +209,7 @@ msgstr "Interiør · ny stue"
 msgid "Labels"
 msgstr "Etiketter"
 
-#: panel.php:218
+#: panel.php:220
 msgid "Live preview"
 msgstr "Forhåndsvisning"
 
@@ -215,7 +221,11 @@ msgstr "Følg førbildet"
 msgid "Minimal"
 msgstr "Minimal"
 
-#: panel.php:190
+#: sharing.php:145
+msgid "Nothing was sent. Check the domain and your consent."
+msgstr "Ingenting ble sendt. Kontroller domenet og samtykket."
+
+#: panel.php:192
 msgid "Original settings restored."
 msgstr "Standardinnstillingene er gjenopprettet."
 
@@ -235,13 +245,21 @@ msgstr "Foto · lys og skygge"
 msgid "Play comparison"
 msgstr "Spill av sammenligning"
 
-#: panel.php:208
+#: panel.php:210
 msgid "Plugin preferences"
 msgstr "Valg for utvidelsen"
 
-#: panel.php:39
+#: panel.php:41
 msgid "Preview unavailable. Check your values and try again."
 msgstr "Forhåndsvisning er utilgjengelig. Sjekk verdiene og prøv igjen."
+
+#: sharing.php:177
+msgid "Privacy policy"
+msgstr "Personvernerklæring"
+
+#: sharing.php:149
+msgid "Removal could not be confirmed. Please try again."
+msgstr "Sletting kunne ikke bekreftes. Prøv igjen."
 
 #: hib-before-after.php:202
 msgid "Remove"
@@ -251,11 +269,11 @@ msgstr "Fjern"
 msgid "Repeat demonstration with pause control"
 msgstr "Gjenta demonstrasjonen med pauseknapp"
 
-#: panel.php:225
+#: panel.php:227
 msgid "Restore defaults"
 msgstr "Gjenopprett standardvalg"
 
-#: panel.php:40
+#: panel.php:42
 msgid "Restore the original settings?"
 msgstr "Gjenopprette de opprinnelige innstillingene?"
 
@@ -267,7 +285,7 @@ msgstr "Retro"
 msgid "Round"
 msgstr "Rundt"
 
-#: panel.php:224
+#: panel.php:226
 msgid "Save changes"
 msgstr "Lagre endringer"
 
@@ -275,13 +293,37 @@ msgstr "Lagre endringer"
 msgid "Select both images to compare them."
 msgstr "Velg begge bildene for å sammenligne dem."
 
-#: panel.php:179
+#: panel.php:181
 msgid "Settings"
 msgstr "Innstillinger"
 
-#: panel.php:190
+#: panel.php:192
 msgid "Settings saved."
 msgstr "Innstillingene er lagret."
+
+#: sharing.php:174
+msgid "Share once"
+msgstr "Del én gang"
+
+#: sharing.php:154
+msgid "Share your website with HIB Tools (optional)"
+msgstr "Del nettstedet ditt med HIB Tools (valgfritt)"
+
+#: sharing.php:167
+msgid "Shared once. No ongoing tracking. Expires on"
+msgstr "Delt én gang. Ingen løpende sporing. Utløper"
+
+#: sharing.php:148
+msgid "Sharing could not be confirmed."
+msgstr "Delingen kunne ikke bekreftes."
+
+#: sharing.php:157
+msgid "Sharing requires a public domain name."
+msgstr "Deling krever et offentlig domenenavn."
+
+#: sharing.php:146
+msgid "Sharing stopped. Your submission has been removed."
+msgstr "Delingen er stoppet. Innsendingen er slettet."
 
 #: product.php:65
 msgid "Show a brief introduction"
@@ -291,6 +333,18 @@ msgstr "Vis en kort introduksjon"
 msgid "Show labels"
 msgstr "Vis etiketter"
 
+#: sharing.php:171
+msgid ""
+"Show the developer where this plugin is used. Send the domain above, "
+"plugin ID and a random removal key once to plugins.hansivar.no. Only HIB "
+"administrators can see the submission. No publication or visitor "
+"tracking."
+msgstr ""
+"Vis utvikleren hvor utvidelsen brukes. Domenet over, utvidelsens ID og en"
+" tilfeldig slettenøkkel sendes én gang til plugins.hansivar.no. Bare HIB-"
+"administratorer kan se delingen. Ingen publisering eller sporing av "
+"besøkende."
+
 #: product.php:52
 msgid "Square"
 msgstr "Firkantet"
@@ -299,7 +353,23 @@ msgstr "Firkantet"
 msgid "Start position (%)"
 msgstr "Startposisjon (%)"
 
-#: panel.php:196
+#: sharing.php:165
+msgid ""
+"Status unknown. Use the removal button to cancel any submission before "
+"trying again."
+msgstr ""
+"Ukjent status. Bruk sletteknappen for å fjerne en eventuell innsending "
+"før du prøver igjen."
+
+#: sharing.php:172
+msgid ""
+"The submission expires after 90 days. You can delete it here sooner. "
+"Uninstalling does not withdraw it. All features work without sharing."
+msgstr ""
+"Delingen utløper etter 90 dager. Du kan slette den her før det. "
+"Avinstallasjon trekker ikke delingen tilbake. Alt fungerer uten deling."
+
+#: panel.php:198
 msgid "User guide"
 msgstr "Brukerveiledning"
 
@@ -314,4 +384,12 @@ msgstr "Vertikal avdekking"
 #: product.php:35
 msgid "Web design · a new layout"
 msgstr "Webdesign · ny layout"
+
+#: sharing.php:169
+msgid "Withdraw and delete submission"
+msgstr "Trekk tilbake og slett delingen"
+
+#: sharing.php:147
+msgid "Your website was shared privately with HIB Tools."
+msgstr "Nettstedet er delt privat med HIB Tools."
 

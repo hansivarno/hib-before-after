@@ -3,7 +3,7 @@
  * Plugin Name: HIB Before & After
  * Plugin URI: https://www.hansivar.no/hib-before-after.html
  * Description: Compare two images in a responsive before and after slider. Drag the divider, swipe, or use the arrow keys to see what changed.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Author: Hans Ivar Bendiksen
  * Author URI: https://www.hansivar.no/
  * License: GPL-2.0-or-later
@@ -22,7 +22,7 @@ defined( 'ABSPATH' ) || exit;
 
 const SLUG        = 'hib-before-after';
 const TITLE       = 'HIB Before & After';
-const VERSION     = '1.0.1';
+const VERSION     = '1.0.2';
 const DIR         = __DIR__ . '/';
 const OPTION      = 'hib_before_after_options';
 const BLOCK       = 'hib/before-after';
